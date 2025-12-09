@@ -1,0 +1,120 @@
+/* ============================
+   GLOBAL PAGE STYLING
+   ============================ */
+
+html, body, [class*="css"] {
+    font-family: "Inter", sans-serif !important;
+}
+
+/* Light gray background for better visual separation */
+body {
+    background-color: #f5f6fa !important;
+}
+
+/* Center the main title and slightly enlarge it */
+h1 {
+    text-align: center !important;
+    font-weight: 700 !important;
+    margin-bottom: 0.5rem !important;
+}
+
+
+/* ============================
+   CARD STYLING FOR SECTIONS
+   ============================ */
+
+.card {
+    background: #ffffff;
+    padding: 1.3rem 1.6rem;
+    border-radius: 12px;
+    box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 1.5rem;
+}
+
+/* Use this by wrapping content in markdown:
+   <div class="card"> ... </div>
+*/
+
+
+/* ============================
+   TABLE IMPROVEMENTS
+   ============================ */
+
+[data-testid="stDataFrame"] {
+    border-radius: 10px !important;
+    overflow: hidden !important;
+}
+
+table {
+    border-collapse: collapse !important;
+}
+
+thead tr {
+    background-color: #e8e9ef !important;
+    font-weight: 600 !important;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f7f7fb !important;
+}
+
+
+/* ============================
+   SIDEBAR IMPROVEMENTS
+   ============================ */
+
+section[data-testid="stSidebar"] {
+    background-color: #ffffff !important;
+    padding-top: 20px !important;
+}
+
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    margin-top: 0.5rem !important;
+}
+
+
+/* ============================
+   METRIC CARDS
+   ============================ */
+
+[data-testid="stMetricValue"] {
+    font-size: 1.6rem !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 0.85rem !important;
+    text-transform: uppercase !important;
+    color: #666 !important;
+}
+
+
+/* ============================
+   BUTTONS
+   ============================ */
+
+button[kind="secondary"], button[kind="primary"] {
+    border-radius: 8px !important;
+    padding: 0.5rem 1.2rem !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+}
+
+/* Download button styling */
+[data-testid="baseButton-download"] {
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    padding: 0.6rem 1.2rem !important;
+}
+
+
+/* ============================
+   MISC UI IMPROVEMENTS
+   ============================ */
+
+/* Reduce padding inside tabs for a tighter look */
+[data-testid="stTabs"] {
+    padding-top: 0.5rem !important;
+}
+
